@@ -1,20 +1,22 @@
 # Kubernetes
 
-It is a plantform!
-A plantform that provide a abstract conception for application which running in cloud providers.
+It is a platform!
+
+A platform that provide a abstract conception for application which running in cloud providers.
 
 ## K8s Components
 
 ### Master component
+
 The master component is high level conception. It controls a cluster. It can be run on any machine in this cluster. 
 
-'kube-apiserver'
+'kube-apiserver' 
 It is a front-end api. It is designed to scale k8s horizontally.(By adding more instances)
 
-'etcd'
+'etcd' 
 A backup component to store all cluster data.(key-value form)
 
-'kube-scheduler'
+'kube-scheduler' 
 Pod arranger. It assign node for newly created pod.
 
 'kube-controller-manager'
@@ -66,7 +68,8 @@ It can be specificlly decribed as:
 2. The resources available to those applications (rest of things)
 3. The policies around how those applications behave, such as restart policies, upgrades, and fault-tolerance (actions of things)
 
-Ref: A Kubernetes object is a “record of intent”–once you create the object, the Kubernetes system will constantly work to ensure that object exists. By creating an object, you’re effectively telling the Kubernetes system what you want your cluster’s workload to look like; this is your cluster’s desired state.
+Ref: `A Kubernetes object is a “record of intent”–once you create the object, the Kubernetes system will constantly work to ensure that object exists. By creating an object, you’re effectively telling the Kubernetes system what you want your cluster’s workload to look like; this is your cluster’s desired state.`
+
 
 It can be created/modified/deleted by k8s api. It is needed for k8s.
 
