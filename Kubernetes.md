@@ -1,4 +1,4 @@
-# Kubenetes
+# Kubernetes
 
 It is a plantform!
 A plantform that provide a abstract conception for application which running in cloud providers.
@@ -66,7 +66,7 @@ It can be specificlly decribed as:
 2. The resources available to those applications (rest of things)
 3. The policies around how those applications behave, such as restart policies, upgrades, and fault-tolerance (actions of things)
 
-Ref: `A Kubernetes object is a “record of intent”–once you create the object, the Kubernetes system will constantly work to ensure that object exists. By creating an object, you’re effectively telling the Kubernetes system what you want your cluster’s workload to look like; this is your cluster’s desired state.`
+Ref: A Kubernetes object is a “record of intent”–once you create the object, the Kubernetes system will constantly work to ensure that object exists. By creating an object, you’re effectively telling the Kubernetes system what you want your cluster’s workload to look like; this is your cluster’s desired state.
 
 It can be created/modified/deleted by k8s api. It is needed for k8s.
 
@@ -74,4 +74,4 @@ One object has two nest object fields -- object spec & object status
 The spec must need. Like a specification of your object. A description doc.
 
 Reference:
-https://kubernetes.io/docs/concepts/
+[K8s Official Document](https://kubernetes.io/docs/concepts/)
